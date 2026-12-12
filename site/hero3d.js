@@ -1,5 +1,8 @@
 /* LAS VEGAS hero + showcase: intro, car turns with the mouse/phone, letters slide on scroll, sideways showcase. No libraries. */
 (function(){
+const xt=document.querySelector('.xtree[data-until]');if(xt&&new Date()>new Date(xt.dataset.until+'T23:59:59'))xt.hidden=true;
+})();
+(function(){
 const hero=document.querySelector('.arm');if(!hero)return;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const tilt=hero.querySelector('.arm-tilt');

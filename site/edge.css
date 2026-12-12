@@ -158,3 +158,29 @@ html:has(body.edge),body.edge{overflow-x:clip}
 .edge h2.reveal.in{transform:none}
 .edge .app-note{color:#555}
 .edge .show h2,.edge .show-end p{color:#fff}
+
+/* ---------- Christmas tree (seasonal) ---------- */
+.bright .xtree{position:relative;overflow:hidden;padding:clamp(80px,9vw,120px) 0;color:#fff;
+ background:radial-gradient(70% 90% at 75% 60%,#14233d 0%,#07101f 60%,#04080f 100%)}
+.xtree[hidden]{display:none}
+.xt-in{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;position:relative;z-index:1}
+.xt-k{font:600 12px Orbitron,Poppins,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ffcf5a;margin:0 0 14px}
+.edge .xtree h2{color:#fff;font-size:clamp(32px,4.6vw,68px)}
+.xt-lead{color:#c8d2e0;font-size:17px;line-height:1.65;max-width:520px;margin:22px 0 28px}
+.xt-facts{list-style:none;display:flex;gap:0;margin:0 0 30px;padding:0;border-top:1px solid #ffffff26;border-bottom:1px solid #ffffff26;max-width:520px}
+.xt-facts li{flex:1;padding:18px 0;display:flex;flex-direction:column;gap:2px}.xt-facts li+li{border-left:1px solid #ffffff26;padding-left:20px}
+.xt-facts b{font:700 26px Orbitron,Poppins,sans-serif;color:#ffcf5a}.xt-facts span{font-size:13px;color:#9fb0c6;text-transform:uppercase;letter-spacing:.08em}
+.xt-btns{display:flex;flex-wrap:wrap;gap:12px}
+.edge .xt-go{background:#ffcf5a;color:#0d0d0d}.edge .xt-go:hover{background:#fff}
+.edge .xt-book{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff80}.edge .xt-book:hover{background:#fff;color:#0d0d0d}
+.xt-tag{margin:24px 0 0;font-size:13px;color:#8fa0b8}.xt-tag b{color:#fff}
+.xt-art{justify-self:center;width:min(100%,420px)}
+.xt-art svg{width:100%;height:auto;display:block;overflow:visible}
+.steeltree .tw{animation:xtTw 2.2s ease-in-out infinite alternate}
+@keyframes xtTw{0%{opacity:.25}100%{opacity:1}}
+.xt-snow{position:absolute;inset:0;pointer-events:none;opacity:.55;
+ background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(1.5px 1.5px at 120px 80px,#fff,transparent),radial-gradient(2px 2px at 200px 150px,#fff,transparent),radial-gradient(1px 1px at 60px 190px,#fff,transparent),radial-gradient(1.5px 1.5px at 260px 40px,#fff,transparent);
+ background-size:300px 220px;animation:xtSnow 18s linear infinite}
+@keyframes xtSnow{to{background-position:60px 660px}}
+@media (max-width:900px){.xt-in{grid-template-columns:1fr}.xt-art{order:-1;width:min(78%,340px)}}
+@media (prefers-reduced-motion:reduce){.steeltree .tw,.xt-snow{animation:none}}
