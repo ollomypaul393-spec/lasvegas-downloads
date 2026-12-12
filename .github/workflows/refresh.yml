@@ -1,0 +1,22 @@
+name: Refresh website data
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/refresh.py', '.github/workflows/refresh.yml']
+permissions:
+  contents: write
+concurrency: refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/refresh.py
+      - run: |
+          git add -A site
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git -c user.name="lasvegas-bot" -c user.email="lasvegas-bot@users.noreply.github.com" commit -m "Refresh website data"
+          git push

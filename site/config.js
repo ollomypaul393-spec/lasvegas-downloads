@@ -1,0 +1,1 @@
+window.LV_SITE_SERVER={};
