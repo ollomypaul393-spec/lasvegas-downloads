@@ -58,7 +58,7 @@ if(waLink){const f=$('#waFloat');f.href=waLink;f.hidden=false;}
 
 /* ---------- dynamic content ---------- */
 let DATA={services:[],packages:[],reviews:[],gallery:[],photos:{},socials:{},stats:{}};
-const DEFAULT_GALLERY=[['site/img/g-front.jpg','Deep shine on a dark saloon'],['site/img/g-headlight.jpg','Headlights crystal clear'],['site/img/g-grille.jpg','Grille detailing'],['site/img/g-bonnet.jpg','Glass and bonnet finish'],['site/img/g-mirror.jpg','Mirrors and trims polished']];
+const DEFAULT_GALLERY=[['site/img/lc-outdoor.jpg','Land Cruiser, washed and shining'],['site/img/lx-interior.jpg','Dashboard detailing'],['site/img/lx-studio.jpg','Polish and shine'],['site/img/lc-interior.jpg','Interior cleaning'],['site/img/g-front.jpg','Deep shine on a dark saloon'],['site/img/g-headlight.jpg','Headlights crystal clear'],['site/img/g-grille.jpg','Grille detailing'],['site/img/g-bonnet.jpg','Glass and bonnet finish'],['site/img/g-mirror.jpg','Mirrors and trims polished']];
 function renderPlans(){const ps=DATA.packages.length?DATA.packages:[];
  $('#plans').innerHTML=ps.map(p=>`<article class="plan ${p.featured?'feat':''}">${p.featured?'<span class="tag">MOST POPULAR</span>':''}<h3>${esc(p.name)}</h3><p class="desc">${esc(p.desc)}</p>
   ${p.price?`<div class="price">${esc(/^\d[\d,. ]*$/.test(p.price)?'TSh '+p.price:p.price)}</div><div class="per">per vehicle</div>`:`<div class="price ask">Price on request</div><div class="per">Ask us for your vehicle</div>`}
