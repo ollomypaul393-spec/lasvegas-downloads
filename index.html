@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="site/site.css?v=5">
-<link rel="stylesheet" href="site/bright.css?v=1">
+<link rel="stylesheet" href="site/bright.css?v=2">
 <script>/* GitHub Pages: send live calls to the LAS VEGAS server */
 window.LV_API='https://lasvegas-carwash.onrender.com';(function(){var f=window.fetch.bind(window);
 window.fetch=function(u,o){if(typeof u==='string'){
@@ -44,19 +44,32 @@ return f(u,o);};})();</script>
 
 <main id="main">
 <!-- HERO -->
-<section class="hero" id="home">
- <div class="wrap hero-in">
-  <div class="hero-copy">
-   <p class="pill reveal">🚿 Bodaboda · Bajaji · Car · Van · Coaster</p>
-   <h1 class="reveal">Every vehicle,<br><span>sparkling clean.</span></h1>
-   <p class="lead reveal">Friendly team, fair prices and a cold ice cream while you wait. Book in seconds or just drive in.</p>
-   <div class="hero-cta reveal"><button class="btn blue lg" data-book>BOOK A WASH</button><a class="btn soft lg" href="https://lasvegas-carwash.onrender.com/get">GET THE APP</a></div>
-   <div class="hero-app reveal"><span class="app-chip plain">✓ Pay by mobile money</span><span class="app-chip plain">✓ Weekly &amp; monthly packages</span></div>
+<section class="hero bhero" id="home">
+ <div class="wrap bento">
+  <div class="bx b-title reveal">
+   <p class="pill">🚿 Bodaboda · Bajaji · Car · Van · Coaster</p>
+   <h1>Every vehicle,<br><span>sparkling clean.</span></h1>
+   <p class="lead">Friendly team, fair prices and a cold ice cream while you wait.</p>
   </div>
-  <div class="hero-art" aria-hidden="true">
-   <div class="blob"></div><div class="bubble b1"></div><div class="bubble b2"></div><div class="bubble b3"></div>
+  <div class="bx b-car" aria-hidden="true">
+   <div class="ring"></div><div class="bubble b1"></div><div class="bubble b2"></div><div class="bubble b3"></div>
    <img src="site/img/hero-car.webp" alt="" width="1100" height="1100" id="heroCar">
-   <div class="badge-card"><b>🍦 + 🧃</b><small>While you wait</small></div>
+   <span class="b-tag">LAS VEGAS<br>CAR WASH</span>
+  </div>
+  <a class="bx b-app reveal" href="https://lasvegas-carwash.onrender.com/get">
+   <img src="site/img/qr-get.svg" alt="" width="84" height="84">
+   <span><b>Get the app</b><small>Scan or tap to download</small></span>
+  </a>
+  <a class="bx b-price reveal" href="#prices">
+   <small>Car wash from</small><b>TSh 3,000</b><small>Bodaboda from 1,000 →</small>
+  </a>
+  <button class="bx b-book reveal" data-book><span>Book a wash</span><i>→</i></button>
+  <a class="bx b-treat reveal" href="#icecream">
+   <span class="b-emo">🍦🧃</span><span><b>Ice cream &amp; juices</b><small>Cold treats while you wait</small></span>
+  </a>
+  <div class="bx b-info reveal">
+   <div class="hero-app"><span class="app-chip plain">✓ Pay by mobile money</span><span class="app-chip plain">✓ Weekly &amp; monthly packages</span></div>
+   <a class="b-more" href="#pricing">See packages <i>→</i></a>
   </div>
  </div>
 </section>
@@ -242,6 +255,6 @@ return f(u,o);};})();</script>
 <!-- Lightbox -->
 <div class="lb" id="lb" hidden><button class="lb-x" aria-label="Close">✕</button><button class="lb-prev" aria-label="Previous">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="lb-next" aria-label="Next">›</button></div>
 
-<script src="site/site.js?v=8"></script><script src="site/xmas.js?v=4"></script><script src="site/lang.js?v=4"></script>
+<script src="site/site.js?v=8"></script><script src="site/xmas.js?v=4"></script><script src="site/lang.js?v=5"></script>
 </body>
 </html>
