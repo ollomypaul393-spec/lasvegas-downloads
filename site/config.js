@@ -1,1 +1,1 @@
-window.LV_SITE_SERVER={};
+window.LV_SITE_SERVER={"phone":"+255 746 900 600","whatsapp":"255746900600","address":"LAS VEGAS CARWASH","mapLink":"https://maps.app.goo.gl/Tv567KXEPXuJ45kh7","instagram":"@las.vegas_carwash","hours":[["Monday – Saturday","07:30 – 21:00"],["Sunday","08:00 – 21:00"]],"lat":-6.129883,"lng":35.760301};
