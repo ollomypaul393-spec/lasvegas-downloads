@@ -184,3 +184,7 @@ html:has(body.edge),body.edge{overflow-x:clip}
 @keyframes xtSnow{to{background-position:60px 660px}}
 @media (max-width:900px){.xt-in{grid-template-columns:1fr}.xt-art{order:-1;width:min(78%,340px)}}
 @media (prefers-reduced-motion:reduce){.steeltree .tw,.xt-snow{animation:none}}
+.xt-photo{margin:0;position:relative;width:min(100%,440px);border-radius:22px;overflow:hidden;box-shadow:0 40px 80px -30px #000,0 0 0 1px #ffffff1a;transform:rotate(1.5deg)}
+.xt-photo img{display:block;width:100%;height:auto}
+.xt-photo figcaption{position:absolute;left:14px;bottom:14px;background:#000000b3;backdrop-filter:blur(6px);color:#fff;padding:8px 14px;border-radius:999px;font-size:13px}
+.xt-photo figcaption b{color:#ffcf5a;font-family:Orbitron,Poppins,sans-serif}
