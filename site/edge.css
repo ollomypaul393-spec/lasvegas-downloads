@@ -1,26 +1,30 @@
+/* LASVEGAS_TYPE_2: Anton for big headings, Montserrat for everything else, both served from our own server */
+@font-face{font-family:Anton;src:url(fonts/anton.woff) format('woff');font-weight:100 900;font-display:swap}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat.woff) format('woff');font-weight:100 900;font-display:swap}
+:root{--fd:Anton,Impact,"Arial Narrow",sans-serif;--fl:Montserrat,system-ui,sans-serif;--fb:Montserrat,system-ui,sans-serif}
 /* LAS VEGAS "edge" look for the whole page, matching the Future Arm style hero:
-   white studio + black sections, Orbitron headings, hairlines, black-and-white photos that wake up in colour. */
+   white studio + black sections, bold headings, hairlines, black-and-white photos that wake up in colour. */
 body.edge{--ink:#0d0d0d;--paper:#f4f5f6;--line2:#0000001a;--acc:#1ba3f0;counter-reset:sec}
 .edge main>section:not(.arm):not(.show){padding:clamp(80px,10vw,130px) 0}
 
 /* section heads: left aligned, numbered, techno font */
 .edge .head,.edge .head.center{text-align:left;margin:0 0 54px;display:grid;grid-template-columns:1fr minmax(0,420px);gap:10px 40px;align-items:end;max-width:none}
 .edge .head .kicker,.edge .app-copy .kicker,.edge .treats-copy .kicker,.edge .about-copy .kicker{grid-column:1/-1;background:none;padding:0;border-radius:0;margin:0 0 6px;
- font:600 12px Orbitron,Poppins,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+ font:600 12px var(--fl);letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
 .edge .head .kicker:before{counter-increment:sec;content:"(" counter(sec,decimal-leading-zero) ")  ";color:inherit;white-space:pre}
-.edge h2{font:700 clamp(28px,3.8vw,56px)/1.06 Orbitron,Poppins,sans-serif;text-transform:uppercase;letter-spacing:.005em;color:var(--ink);margin:0}
+.edge h2{font:700 clamp(28px,3.8vw,56px)/1.06 var(--fd);text-transform:uppercase;letter-spacing:.005em;color:var(--ink);margin:0}
 .edge .head .sub{margin:0;color:#555;font-size:15px;line-height:1.6;justify-self:end}
-.edge h3{font-family:Orbitron,Poppins,sans-serif;text-transform:uppercase;letter-spacing:.03em}
+.edge h3{font-family:var(--fl);text-transform:uppercase;letter-spacing:.03em}
 
 /* buttons */
-.edge .btn{border-radius:999px;font-family:Orbitron,Poppins,sans-serif;font-weight:600;letter-spacing:.08em;font-size:13px}
+.edge .btn{border-radius:999px;font-family:var(--fl);font-weight:600;letter-spacing:.08em;font-size:13px}
 .edge .btn.blue{background:var(--ink);color:#fff;box-shadow:none}.edge .btn.blue:hover{background:var(--acc)}
 .edge .btn.soft,.edge .btn.out{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
 .edge .btn.soft:hover,.edge .btn.out:hover{background:var(--ink);color:#fff}
 
 /* nav: clean white, black book button */
 .edge .nav .nav-book{background:var(--ink)}.edge .nav .nav-book:hover{background:var(--acc)}
-.edge .links a{font-family:Orbitron,Poppins,sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.edge .links a{font-family:var(--fl);font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
 
 /* ---------- prices: a row of tall price columns ---------- */
 .edge .prices{background:#fff}
@@ -29,11 +33,11 @@ body.edge{--ink:#0d0d0d;--paper:#f4f5f6;--line2:#0000001a;--acc:#1ba3f0;counter-
 .edge .vcard:first-child{border-left:0}
 .edge .vcard .vic{width:auto;height:auto;background:none;font-size:44px;filter:grayscale(1);margin:0 0 auto;transition:filter .4s,transform .4s;justify-content:flex-start}
 .edge .vcard h3{font-size:14px;margin:18px 0 0;color:inherit}
-.edge .vcard .vp{font:700 clamp(26px,2.6vw,40px)/1 Orbitron,Poppins,sans-serif;color:inherit;margin:0}
-.edge .vcard .vp small{display:block;font:500 11px Orbitron,Poppins,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#888;margin-bottom:6px}
+.edge .vcard .vp{font:700 clamp(26px,2.6vw,40px)/1 var(--fd);color:inherit;margin:0}
+.edge .vcard .vp small{display:block;font:500 11px var(--fl);letter-spacing:.1em;text-transform:uppercase;color:#888;margin-bottom:6px}
 .edge .vcard:hover,.edge .vcard.feat{background:var(--ink);color:#fff}
 .edge .vcard:hover .vic,.edge .vcard.feat .vic{filter:none;transform:scale(1.1)}
-.edge .vcard.feat:after{content:"Most washed";position:absolute;top:16px;right:16px;font:600 10px Orbitron,Poppins,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+.edge .vcard.feat:after{content:"Most washed";position:absolute;top:16px;right:16px;font:600 10px var(--fl);letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
 .edge .vcard{position:relative}
 
 /* ---------- packages ---------- */
@@ -42,8 +46,8 @@ body.edge{--ink:#0d0d0d;--paper:#f4f5f6;--line2:#0000001a;--acc:#1ba3f0;counter-
 .edge .plan{background:#fff;border-radius:6px;border:1px solid var(--line2);box-shadow:none;padding:34px 28px;transition:transform .4s,box-shadow .4s}
 .edge .plan:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px #0006}
 .edge .plan h3{font-size:18px;color:var(--ink)}
-.edge .plan .price{font:700 34px Orbitron,Poppins,sans-serif;color:var(--ink)}
-.edge .plan .tag{background:var(--acc);color:#fff;border-radius:999px;font:600 10px Orbitron,Poppins,sans-serif;letter-spacing:.1em}
+.edge .plan .price{font:700 34px var(--fd);color:var(--ink)}
+.edge .plan .tag{background:var(--acc);color:#fff;border-radius:999px;font:600 10px var(--fl);letter-spacing:.1em}
 .edge .plan.feat{background:var(--ink);color:#fff;border-color:var(--ink)}
 .edge .plan.feat h3,.edge .plan.feat .price{color:#fff}.edge .plan.feat .desc,.edge .plan.feat .per,.edge .plan.feat li{color:#bbb}
 .edge .plan.feat .btn{background:var(--acc);color:#fff;box-shadow:none}
@@ -57,7 +61,7 @@ body.edge{--ink:#0d0d0d;--paper:#f4f5f6;--line2:#0000001a;--acc:#1ba3f0;counter-
 .edge .svc:hover{background:#ffffff0d;transform:none}
 .edge .svc h3{color:#fff;font-size:16px}.edge .svc p{color:#aaa}
 .edge .svc .ic,.edge .why-item .ic{background:transparent;color:var(--acc);box-shadow:inset 0 0 0 1.5px #ffffff33;border-radius:50%}
-.edge .svc .price{color:var(--acc);font-family:Orbitron,Poppins,sans-serif}
+.edge .svc .price{color:var(--acc);font-family:var(--fl)}
 
 /* ---------- app ---------- */
 .edge .app{background:#fff;color:var(--ink)}
@@ -68,7 +72,7 @@ body.edge{--ink:#0d0d0d;--paper:#f4f5f6;--line2:#0000001a;--acc:#1ba3f0;counter-
 .edge .store svg{stroke:currentColor}
 .edge .app-note a{color:var(--ink)}
 .edge .qr-card{background:var(--paper);border-radius:6px;box-shadow:none;border:1px solid var(--line2);color:var(--ink)}
-.edge .qr-card b{font-family:Orbitron,Poppins,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.edge .qr-card b{font-family:var(--fl);text-transform:uppercase;letter-spacing:.06em}
 
 /* ---------- ice cream ---------- */
 .edge .treats{background:var(--paper)}
@@ -93,7 +97,7 @@ body.edge{--ink:#0d0d0d;--paper:#f4f5f6;--line2:#0000001a;--acc:#1ba3f0;counter-
 .edge .steps{gap:0;border-top:1px solid var(--ink)}
 .edge .steps li{background:transparent;border-radius:0;box-shadow:none;border-left:1px solid var(--line2);padding:30px 24px;text-align:left}
 .edge .steps li:first-child{border-left:0}
-.edge .steps .n{background:none;color:var(--ink);width:auto;height:auto;font:700 56px/1 Orbitron,Poppins,sans-serif;box-shadow:none;margin:0 0 18px;display:block;-webkit-text-stroke:1.5px var(--ink);color:transparent}
+.edge .steps .n{background:none;color:var(--ink);width:auto;height:auto;font:700 56px/1 var(--fd);box-shadow:none;margin:0 0 18px;display:block;-webkit-text-stroke:1.5px var(--ink);color:transparent}
 .edge .steps li:hover .n{color:var(--ink)}
 .edge .steps h3{font-size:15px;color:var(--ink)}
 
@@ -106,7 +110,7 @@ body.edge{--ink:#0d0d0d;--paper:#f4f5f6;--line2:#0000001a;--acc:#1ba3f0;counter-
 .edge .about{background:#fff}
 .edge .about-photo{border-radius:6px;box-shadow:none;background:#ddd}
 .edge .about-photo img{filter:grayscale(1);transition:filter 1s}.edge .about-photo.in img{filter:none;transition-delay:.6s}
-.edge .counters b{font-family:Orbitron,Poppins,sans-serif;color:var(--ink)}
+.edge .counters b{font-family:var(--fd);color:var(--ink)}
 
 /* ---------- CTA (black, huge type) ---------- */
 .edge .cta{background:var(--ink)}
@@ -119,7 +123,7 @@ body.edge{--ink:#0d0d0d;--paper:#f4f5f6;--line2:#0000001a;--acc:#1ba3f0;counter-
 .edge .contact{background:var(--paper)}
 .edge .c-card{background:#fff;border-radius:6px;box-shadow:none;border:1px solid var(--line2)}
 .edge .c-card .ic{background:var(--ink);color:#fff;border-radius:50%}
-.edge .c-card small{font-family:Orbitron,Poppins,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:10.5px}
+.edge .c-card small{font-family:var(--fl);text-transform:uppercase;letter-spacing:.08em;font-size:10.5px}
 .edge .map{border-radius:6px;filter:grayscale(1);transition:filter .6s}.edge .map:hover{filter:none}
 .edge .c-form{background:#fff;border-radius:6px;box-shadow:none;border:1px solid var(--line2)}
 .edge .c-form h3{font-size:18px}
@@ -127,8 +131,8 @@ body.edge{--ink:#0d0d0d;--paper:#f4f5f6;--line2:#0000001a;--acc:#1ba3f0;counter-
 
 /* ---------- footer ---------- */
 .edge .foot{background:var(--ink)}
-.edge .foot h4{font-family:Orbitron,Poppins,sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:#fff}
-.edge .foot:before{content:"LAS VEGAS";display:block;font:800 clamp(60px,15vw,230px)/.9 Orbitron,Poppins,sans-serif;color:transparent;-webkit-text-stroke:1.5px #ffffff26;
+.edge .foot h4{font-family:var(--fl);text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:#fff}
+.edge .foot:before{content:"LAS VEGAS";display:block;font:800 clamp(60px,15vw,230px)/.9 var(--fd);color:transparent;-webkit-text-stroke:1.5px #ffffff26;
  text-align:center;letter-spacing:-.02em;padding:40px 0 10px;white-space:nowrap;overflow:hidden}
 
 /* ---------- motion: things slide up and photos open like a curtain ---------- */
@@ -164,12 +168,12 @@ html:has(body.edge),body.edge{overflow-x:clip}
  background:radial-gradient(70% 90% at 75% 60%,#14233d 0%,#07101f 60%,#04080f 100%)}
 .xtree[hidden]{display:none}
 .xt-in{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;position:relative;z-index:1}
-.xt-k{font:600 12px Orbitron,Poppins,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ffcf5a;margin:0 0 14px}
+.xt-k{font:600 12px var(--fl);letter-spacing:.16em;text-transform:uppercase;color:#ffcf5a;margin:0 0 14px}
 .edge .xtree h2{color:#fff;font-size:clamp(32px,4.6vw,68px)}
 .xt-lead{color:#c8d2e0;font-size:17px;line-height:1.65;max-width:520px;margin:22px 0 28px}
 .xt-facts{list-style:none;display:flex;gap:0;margin:0 0 30px;padding:0;border-top:1px solid #ffffff26;border-bottom:1px solid #ffffff26;max-width:520px}
 .xt-facts li{flex:1;padding:18px 0;display:flex;flex-direction:column;gap:2px}.xt-facts li+li{border-left:1px solid #ffffff26;padding-left:20px}
-.xt-facts b{font:700 26px Orbitron,Poppins,sans-serif;color:#ffcf5a}.xt-facts span{font-size:13px;color:#9fb0c6;text-transform:uppercase;letter-spacing:.08em}
+.xt-facts b{font:700 26px var(--fd);color:#ffcf5a}.xt-facts span{font-size:13px;color:#9fb0c6;text-transform:uppercase;letter-spacing:.08em}
 .xt-btns{display:flex;flex-wrap:wrap;gap:12px}
 .edge .xt-go{background:#ffcf5a;color:#0d0d0d}.edge .xt-go:hover{background:#fff}
 .edge .xt-book{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff80}.edge .xt-book:hover{background:#fff;color:#0d0d0d}
@@ -187,4 +191,26 @@ html:has(body.edge),body.edge{overflow-x:clip}
 .xt-photo{margin:0;position:relative;width:min(100%,440px);border-radius:22px;overflow:hidden;box-shadow:0 40px 80px -30px #000,0 0 0 1px #ffffff1a;transform:rotate(1.5deg)}
 .xt-photo img{display:block;width:100%;height:auto}
 .xt-photo figcaption{position:absolute;left:14px;bottom:14px;background:#000000b3;backdrop-filter:blur(6px);color:#fff;padding:8px 14px;border-radius:999px;font-size:13px}
-.xt-photo figcaption b{color:#ffcf5a;font-family:Orbitron,Poppins,sans-serif}
+.xt-photo figcaption b{color:#ffcf5a;font-family:var(--fl)}
+/* LASVEGAS_TYPE_2: Anton is narrower and taller than the old font, so the big headings get a little more size and tighter lines */
+.edge h2,.show h2{font-size:clamp(36px,4.8vw,76px);line-height:1;letter-spacing:.01em;font-weight:400}
+.bright .arm h1{font-size:clamp(40px,5.6vw,94px);line-height:.98;letter-spacing:.01em;font-weight:400}
+.edge .cta h2{font-size:clamp(40px,6.2vw,96px)}
+.edge .xtree h2{font-size:clamp(40px,5.6vw,84px)}
+.marq span{font-size:clamp(22px,3vw,40px);letter-spacing:.03em;font-weight:400}
+.edge .vcard .vp{font-size:clamp(32px,3.2vw,48px);font-weight:400;letter-spacing:.01em}
+.edge .plan .price{font-size:42px;font-weight:400;letter-spacing:.01em}
+.edge .counters b,.xt-facts b,.show-card figcaption b,.show-end p{font-weight:400;letter-spacing:.01em}
+.show-end p{font-size:clamp(28px,3vw,44px);line-height:1.05}
+.edge .steps .n{font-weight:400;font-size:68px}
+.edge .foot:before{font-weight:400;letter-spacing:.01em}
+.arm-ghost span{font-weight:400}
+.edge .btn{font-weight:700;letter-spacing:.06em}
+.edge h3{font-weight:700;letter-spacing:.02em}
+@media (max-width:560px){.bright .arm h1{font-size:42px}.edge h2,.show h2{font-size:38px}}
+/* hero: room for the header and the holiday bar, and keep the car clear of the text on the right */
+.bright .arm{padding-top:112px}body.lv-xmas.bright .arm{padding-top:152px}
+.arm-in{min-height:calc(100svh - 190px)}
+.arm-tilt{left:46%;top:61%;width:min(54vw,880px)}
+.arm-side{max-width:300px}
+@media (max-width:900px){.bright .arm{padding-top:100px}body.lv-xmas.bright .arm{padding-top:216px}body.lv-xmas.bright .arm-stage{top:205px}.arm-tilt{left:52%;width:min(98vw,700px)}.arm-in{min-height:0}.arm-side{max-width:none}}
