@@ -80,7 +80,7 @@ function renderSocial(){const s=DATA.socials||{},l=[];const url=(v,base)=>/^http
  $('#socials').innerHTML=l.join('');}
 function renderPhotos(){const p=DATA.photos||{};if(p.about)$('#aboutPhoto').src=p.about;if(p.cta)$('#ctaPhoto').src=p.cta;}
 function renderCounters(){const st=DATA.stats||{},c=[];if(st.washes>=50)c.push(['washes',st.washes,'Cars cleaned']);if(st.customers>=50)c.push(['customers',st.customers,'Customers served']);
- const el=$('#counters');if(!c.length)return;el.hidden=false;el.innerHTML=c.map(([k,n,l])=>`<div><b data-count="${n}">0</b><span>${l}</span></div>`).join('');}
+ const el=$('#counters');if(!c.length)return;el.hidden=false;el.innerHTML=c.map(([k,n,l])=>`<div><b data-count="${n}">${Number(n).toLocaleString('en-US')}</b><span>${l}</span></div>`).join('');}
 function renderServices(){const sel=$('#bService');const list=DATA.services.length?DATA.services:[];
  sel.innerHTML=list.length?list.map(s=>`<option value="${esc(s.id)}" data-price="${Number(s.price)||0}">${esc(s.name)}${s.price?' · '+tsh(s.price):''}</option>`).join(''):'<option value="">Services will appear soon</option>';price();}
 function price(){const o=$('#bService').selectedOptions[0];$('#bPrice').textContent=o&&Number(o.dataset.price)?tsh(o.dataset.price):'—';}
