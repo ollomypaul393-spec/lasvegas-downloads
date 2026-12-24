@@ -16,13 +16,10 @@
 <link rel="canonical" href="https://lasvegas-carwash.onrender.com/">
 <link rel="icon" type="image/png" sizes="32x32" href="site/img/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="site/img/icon-192.png"><link rel="apple-touch-icon" href="site/img/apple-touch-icon.png">
 <link rel="preload" href="site/fonts/interdisplay-800.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" href="site/img/hero-lc.webp" as="image">
-<link rel="preload" href="site/fonts/montserrat.woff" as="font" type="font/woff" crossorigin>
+
+
 <link rel="stylesheet" href="site/site.css?v=5">
-<link rel="stylesheet" href="site/bright.css?v=4">
-<link rel="stylesheet" href="site/hero3d.css?v=5">
-<link rel="stylesheet" href="site/edge.css?v=5">
-<link rel="stylesheet" href="site/clean.css?v=2">
+<link rel="stylesheet" href="site/lv.css?v=8">
 <script>/* GitHub Pages: send live calls to the LAS VEGAS server */
 window.LV_API='https://lasvegas-carwash.onrender.com';(function(){var f=window.fetch.bind(window);
 window.fetch=function(u,o){if(typeof u==='string'){
@@ -32,230 +29,184 @@ return f(u,o);};})();</script>
 <script src="site/config.js"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoWash", "name": "LAS VEGAS Car Wash", "url": "https://lasvegas-carwash.onrender.com/", "image": "https://lasvegas-carwash.onrender.com/site/img/og-image.jpg?v=2", "logo": "https://lasvegas-carwash.onrender.com/site/img/icon-512.png", "telephone": "+255746900600", "address": {"@type": "PostalAddress", "streetAddress": "Mathias Street, Miyuji", "addressLocality": "Dodoma", "addressRegion": "Dodoma", "addressCountry": "TZ"}, "priceRange": "TSh 1,000 – 40,000", "sameAs": ["https://www.instagram.com/las.vegas_carwash/", "https://www.tiktok.com/@las.vegascarwash"], "legalName": "CHRISTINA EMMANUEL OLLOMY", "alternateName": "LAS VEGAS Carwash"}</script>
 </head>
-<body class="bright clean">
+<body class="lv">
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="nav" id="top">
  <div class="wrap nav-in">
-  <a class="brand" href="#home" aria-label="LAS VEGAS Car Wash home"><img src="site/img/logo.png" alt="LAS VEGAS Car Wash" width="54" height="39"><span><b>LAS VEGAS</b><small>CAR WASH</small></span></a>
+  <a class="brand" href="#home" aria-label="LAS VEGAS Car Wash home"><img src="site/img/logo.png" alt="LAS VEGAS Car Wash" width="54" height="39"><span><b>LAS VEGAS</b><small>Car Wash</small></span></a>
   <nav class="links" aria-label="Main">
-   <a href="#home">Home</a><a href="#prices">Prices</a><a href="#pricing">Packages</a><a href="#app">The app</a><a href="#icecream">Ice cream</a><a href="#contact">Contact</a>
+   <a href="#prices">Prices</a><a href="#services">Services</a><a href="#pricing">Packages</a><a href="#app">App</a><a href="#faq">Questions</a><a href="#contact">Contact</a>
   </nav>
-  <button class="btn blue nav-book" data-book>BOOK NOW</button>
+  <button class="lvb primary nav-book" data-book>Book a wash</button>
   <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><i></i><i></i><i></i></button>
  </div>
  <div class="mobile-menu" id="mobileMenu" hidden>
-  <a href="#home">Home</a><a href="#prices">Prices</a><a href="#pricing">Packages</a><a href="#app">The app</a><a href="#icecream">Ice cream</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
-  <button class="btn blue" data-book>BOOK NOW</button>
+  <a href="#prices">Prices</a><a href="#services">Services</a><a href="#pricing">Packages</a><a href="#app">App</a><a href="#icecream">Ice cream</a><a href="#gallery">Our work</a><a href="#faq">Questions</a><a href="#contact">Contact</a>
+  <button class="lvb primary" data-book>Book a wash</button>
  </div>
 </header>
 
 <main id="main">
-<!-- HERO -->
-<section class="hero ch" id="home">
- <div class="ch-bg" aria-hidden="true"><img src="site/img/lc-outdoor.jpg" alt="" id="heroCar" width="1600" height="1067" fetchpriority="high"></div>
- <div class="wrap ch-in">
-  <p class="ch-kicker reveal">LAS VEGAS CAR WASH · MIYUJI, DODOMA</p>
-  <h1 class="ch-h1">Every vehicle,<br><span>sparkling clean.</span></h1>
-  <p class="ch-sub reveal">Bodaboda, bajaji, cars, vans and coasters. Book a time, skip the queue and pay by phone, with a cold ice cream while you wait.</p>
-  <div class="ch-btns reveal"><button class="cbtn primary" data-book>Book a wash</button><a class="cbtn ghost" href="#prices">See prices</a><a class="ch-link" href="https://lasvegas-carwash.onrender.com/get">Get the app <i>→</i></a></div>
-  <div class="ch-pay reveal"><span class="ch-pay-k">Pay your way</span><div class="ch-pay-strip"><div class="ch-pay-in"><b>M-Pesa</b><b>Mixx by Yas</b><b>Airtel Money</b><b>HaloPesa</b><b>QR code</b><b>Cash</b><b>M-Pesa</b><b>Mixx by Yas</b><b>Airtel Money</b><b>HaloPesa</b><b>QR code</b><b>Cash</b></div></div></div>
+<section class="hx" id="home">
+ <div class="wrap hx-grid">
+  <div class="hx-copy">
+   <p class="hx-where">Miyuji, Dodoma</p>
+   <h1>The car wash you can book, track and pay from your phone.</h1>
+   <p class="hx-lead">Bodaboda, bajaji, cars, vans and coasters. Pick a time, skip the queue, and get a message the moment your vehicle is ready.</p>
+   <div class="hx-btns"><button class="lvb primary lg" data-book>Book a wash</button><a class="lvb quiet lg" href="#prices">See prices</a></div>
+   <div class="hero-app"></div>
+  </div>
+  <div class="hx-visual">
+   <figure class="hx-photo"><img src="site/img/lc-outdoor.jpg" alt="A black Land Cruiser after a full wash at LAS VEGAS" width="1600" height="1067" fetchpriority="high"></figure>
+   <div class="ticket" aria-label="Example of a wash in the LAS VEGAS app">
+    <div class="tk-top"><span class="plate">T 123 ABC</span><span class="tk-svc">Full wash<small>Bay 2 · 10:30</small></span></div>
+    <ol class="tk-steps"><li class="done">Booked</li><li class="done">Washing</li><li class="now">Ready to collect</li></ol>
+    <div class="tk-pay"><span>Paid with M-Pesa</span><b>TSh 20,000</b></div>
+   </div>
+  </div>
  </div>
- <div class="wrap ch-stats reveal">
-  <div><b>5</b><span>vehicle types, from bodaboda to coaster</span></div>
-  <div><b>4</b><span>mobile money networks accepted</span></div>
-  <div><b>1 app</b><span>to book, pay and see every wash</span></div>
-  <div><b>🍦</b><span>ice cream &amp; cold juices while you wait</span></div>
+ <div class="wrap hx-pay">
+  <span>Pay with</span><ul><li>M-Pesa</li><li>Mixx by Yas</li><li>Airtel Money</li><li>HaloPesa</li><li>QR code</li><li>Cash</li></ul>
  </div>
 </section>
-<!-- MARQUEE -->
-<div class="marq" aria-hidden="true"><div class="marq-in"><span>Bodaboda</span><span>Bajaji</span><span>Car</span><span>Van</span><span>Coaster</span><span>Interior</span><span>Polish</span><span>Engine wash</span><span>Bodaboda</span><span>Bajaji</span><span>Car</span><span>Van</span><span>Coaster</span><span>Interior</span><span>Polish</span><span>Engine wash</span></div></div>
 
-<!-- CHRISTMAS TREE (shows until 7 January) -->
 <section class="xtree" id="christmas-tree" data-until="2027-01-07">
- <div class="xt-snow" aria-hidden="true"></div>
  <div class="wrap xt-in">
   <div class="xt-copy">
-   <p class="xt-k reveal">Christmas at LAS VEGAS</p>
-   <h2 class="reveal">An 8-metre<br>steel Christmas tree</h2>
-   <p class="xt-lead reveal">We built it ourselves, and it stands right here at LAS VEGAS Car Wash. Come in the evening when the lights are on, bring the family and take photos. It's free to come and see.</p>
-   <ul class="xt-facts reveal"><li><b>8 m</b><span>tall</span></li><li><b>Steel</b><span>made by us</span></li><li><b>Free</b><span>for everyone</span></li></ul>
-   <div class="xt-btns reveal"><a class="btn xt-go" href="https://lasvegas-carwash.onrender.com/directions" target="_blank" rel="noopener">GET DIRECTIONS</a><button class="btn xt-book" data-book>BOOK A WASH WHILE YOU'RE HERE</button></div>
-   <p class="xt-tag reveal">Share your photo: <b>#LasVegasXmasTree</b> · IG @las.vegas_carwash · TikTok @las.vegascarwash</p>
+   <p class="xt-k">Christmas at LAS VEGAS</p>
+   <h2>An 8-metre Christmas tree, lit up every evening</h2>
+   <p class="xt-lead">It stands right here at the car wash. Come in the evening, bring the family and take photos. It's free to come and see.</p>
+   <div class="xt-btns"><a class="lvb yellow" href="https://lasvegas-carwash.onrender.com/directions" target="_blank" rel="noopener">Get directions</a><button class="lvb onDark" data-book>Book a wash while you're here</button></div>
+   <p class="xt-tag">Share your photo with #LasVegasXmasTree</p>
   </div>
-  <figure class="xt-art xt-photo reveal"><img src="site/img/xmas-tree.jpg" alt="The 8-metre steel Christmas tree at LAS VEGAS Car Wash, lit up at night" width="900" height="1385" loading="lazy"><figcaption><b>8 m</b> tall · lit up every evening</figcaption></figure>
+  <figure class="xt-photo"><img src="site/img/xmas-tree.jpg" alt="The 8-metre Christmas tree at LAS VEGAS Car Wash, lit up at night" width="900" height="1385" loading="lazy"></figure>
  </div>
 </section>
 
-<!-- SHOWCASE -->
-<section class="show" id="showcase" aria-label="Our work">
- <div class="show-sticky">
-  <div class="show-head wrap"><p class="show-k">Inside &amp; out</p><h2>Every detail, done right.</h2><p class="show-count"><b>01</b> / 04</p></div>
-  <div class="show-track">
-   <figure class="show-card"><div class="show-img"><img src="site/img/lc-outdoor.jpg" alt="Black Land Cruiser after a full wash" loading="lazy" width="988" height="614"></div><figcaption><b>01</b><span>Exterior wash</span><small>Body, wheels and glass. Hand dried, no streaks.</small></figcaption></figure>
-   <figure class="show-card"><div class="show-img"><img src="site/img/lc-interior.jpg" alt="Clean Land Cruiser interior" loading="lazy" width="988" height="610"></div><figcaption><b>02</b><span>Interior cleaning</span><small>Seats, mats, dashboard and doors, vacuumed and wiped.</small></figcaption></figure>
-   <figure class="show-card"><div class="show-img"><img src="site/img/lx-studio.jpg" alt="Black Lexus with a deep shine" loading="lazy" width="1094" height="730"></div><figcaption><b>03</b><span>Polish &amp; shine</span><small>A deep gloss that makes black paint look new.</small></figcaption></figure>
-   <figure class="show-card"><div class="show-img"><img src="site/img/lx-interior.jpg" alt="Detailed Lexus dashboard" loading="lazy" width="1304" height="694"></div><figcaption><b>04</b><span>Dashboard detailing</span><small>Screens, buttons and vents, cleaned with care.</small></figcaption></figure>
-   <div class="show-end"><p>Ready for yours?</p><button class="arm-more" data-book><span>Book a wash</span><i>→</i></button></div>
-  </div>
- </div>
-</section>
-
-<!-- PRICES BY VEHICLE -->
 <section class="prices" id="prices">
  <div class="wrap">
-  <div class="head center"><p class="kicker reveal">Prices</p><h2 class="reveal">A fair price for every vehicle</h2><p class="sub reveal">Prices in TSh. Ask us about interior cleaning, polish and engine wash.</p></div>
-  <div class="vgrid">
-   <article class="vcard reveal"><div class="vic">🏍️</div><h3>Bodaboda</h3><p class="vp"><small>from</small> 1,000</p></article>
-   <article class="vcard reveal"><div class="vic">🛺</div><h3>Bajaji</h3><p class="vp">3,000</p></article>
-   <article class="vcard reveal feat"><div class="vic">🚗</div><h3>Car</h3><p class="vp"><small>from</small> 3,000</p></article>
-   <article class="vcard reveal"><div class="vic">🚐</div><h3>Van</h3><p class="vp">7,000</p></article>
-   <article class="vcard reveal"><div class="vic">🚌</div><h3>Coaster</h3><p class="vp">10,000</p></article>
-  </div>
+  <div class="hd"><h2>What a wash costs</h2><p>Prices in Tanzanian shillings for a standard wash. Interior, polish and engine cleaning are priced when you arrive.</p></div>
+  <ul class="rate">
+   <li><span class="rv">Bodaboda</span><span class="rp"><small>from</small> 1,000</span><button class="lvb line sm" data-book>Book</button></li>
+   <li><span class="rv">Bajaji</span><span class="rp"><small>&nbsp;</small>3,000</span><button class="lvb line sm" data-book>Book</button></li>
+   <li><span class="rv">Car</span><span class="rp"><small>from</small> 3,000</span><button class="lvb line sm" data-book>Book</button></li>
+   <li><span class="rv">Van</span><span class="rp"><small>&nbsp;</small>7,000</span><button class="lvb line sm" data-book>Book</button></li>
+   <li><span class="rv">Coaster</span><span class="rp"><small>&nbsp;</small>10,000</span><button class="lvb line sm" data-book>Book</button></li>
+  </ul>
  </div>
 </section>
 
-<!-- PACKAGES -->
-<section class="pricing" id="pricing">
- <div class="wrap">
-  <div class="head center"><p class="kicker reveal">Packages</p><h2 class="reveal">Pick your level of shine</h2><p class="sub reveal">Save more with weekly and monthly wash packages. Buy them in the app and pay by phone.</p></div>
-  <div class="plans" id="plans"></div>
-  <p class="center-note reveal"><a class="btn soft" href="https://lasvegas-carwash.onrender.com/get">See weekly &amp; monthly packages in the app →</a></p>
- </div>
-</section>
-
-<!-- SERVICES -->
 <section class="services" id="services">
  <div class="wrap">
-  <div class="head center"><p class="kicker reveal">Our services</p><h2 class="reveal">Care for every part of your vehicle</h2><p class="sub reveal">Choose one service or combine them. Not sure? Ask us when you arrive.</p></div>
+  <div class="hd"><h2>Everything we clean</h2><p>Choose one service or combine them. Not sure what your vehicle needs? Ask us when you arrive.</p></div>
   <div class="svc-grid" id="svcGrid"></div>
  </div>
 </section>
 
-<!-- APP -->
-<section class="app" id="app">
- <div class="wrap app-in">
-  <div class="app-copy">
-   <p class="kicker reveal">The LAS VEGAS app</p>
-   <h2 class="reveal">Your car wash in your pocket</h2>
-   <ul class="app-list reveal"><li>Book a wash and pick your time</li><li>Pay by M-Pesa, Mixx, Airtel or HaloPesa</li><li>Wash packages, points and birthday gifts</li><li>A message when your car is ready</li></ul>
-   <div class="app-btns reveal">
-    <a class="store" href="https://lasvegas-carwash.onrender.com/get"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14"/></svg><span><small>Free</small><b>Download the app</b></span></a>
-    <a class="store ghosty" href="https://lasvegas-carwash.onrender.com/app"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span><small>iPhone &amp; computer</small><b>Open web app</b></span></a>
-   </div>
-   <p class="app-note reveal">Old phone? <a href="https://lasvegas-carwash.onrender.com/download-old">Get the version for older Android phones</a>.</p>
-  </div>
-  <div class="app-qr reveal"><div class="qr-card"><img src="site/img/qr-get.svg" alt="QR code to download the LAS VEGAS app" width="200" height="200"><b>Scan to download</b><small>Android &amp; iPhone</small></div></div>
- </div>
-</section>
-
-<!-- ICE CREAM & JUICES -->
-<section class="treats" id="icecream">
- <div class="wrap treats-in">
-  <div class="treats-art reveal" aria-hidden="true">
-   <svg viewBox="0 0 320 300" role="img"><circle cx="160" cy="150" r="140" fill="#FFE3EE"/><g transform="translate(70 40)"><path d="M40 120 L70 230 L100 120 Z" fill="#E9A85B"/><path d="M48 132l44 0M54 152l32 0M60 172l20 0" stroke="#C9853B" stroke-width="5" stroke-linecap="round"/><circle cx="52" cy="104" r="30" fill="#FF8FB8"/><circle cx="88" cy="104" r="30" fill="#FFF3C4"/><circle cx="70" cy="76" r="30" fill="#8FD3FF"/><circle cx="80" cy="66" r="7" fill="#fff" opacity=".7"/></g><g transform="translate(185 95)"><path d="M0 0h70l-8 120H8z" fill="#fff" stroke="#0B1B3A" stroke-width="5" stroke-linejoin="round"/><path d="M4 40h62l-5 76H9z" fill="#FFB547"/><path d="M48 -30l-8 70" stroke="#1BA3F0" stroke-width="7" stroke-linecap="round"/><circle cx="22" cy="72" r="5" fill="#fff" opacity=".7"/><circle cx="40" cy="92" r="4" fill="#fff" opacity=".7"/></g></svg>
-  </div>
-  <div class="treats-copy">
-   <p class="kicker reveal">New at LAS VEGAS</p>
-   <h2 class="reveal">Ice cream &amp; cold juices while you wait</h2>
-   <p class="reveal">Relax with a cold ice cream or a fresh juice while we make your vehicle shine. Perfect for the kids, perfect for a hot afternoon.</p>
-   <ul class="treat-list reveal"><li>🍦 Ice cream cones &amp; cups</li><li>🧃 Fresh juices</li><li>🥤 Cold drinks</li></ul>
-   <p class="small reveal">Ask at the counter for today's flavours.</p>
-  </div>
- </div>
-</section>
-
-<!-- WHY -->
-<section class="why" id="why">
+<section class="pricing" id="pricing">
  <div class="wrap">
-  <div class="head center"><p class="kicker reveal">Why LAS VEGAS</p><h2 class="reveal">Why our customers keep coming back</h2></div>
-  <div class="why-grid" id="whyGrid"></div>
+  <div class="hd"><h2>Wash packages</h2><p>Save with weekly and monthly packages. Buy them in the app and pay by phone.</p></div>
+  <div class="plans" id="plans"></div>
  </div>
 </section>
 
-<!-- GALLERY -->
-<section class="gallery" id="gallery">
+<section class="steps-sec" id="process">
  <div class="wrap">
-  <div class="head center"><p class="kicker reveal">Our work</p><h2 class="reveal">The finish speaks for itself</h2></div>
-  <div class="g-grid" id="gGrid"></div>
- </div>
-</section>
-
-<!-- PROCESS -->
-<section class="process" id="process">
- <div class="wrap">
-  <div class="head center"><p class="kicker reveal">How it works</p><h2 class="reveal">Four steps from dusty to sparkling</h2></div>
+  <div class="hd"><h2>How a visit works</h2></div>
   <ol class="steps">
-   <li class="reveal"><span class="n">01</span><h3>Choose</h3><p>Pick a wash or package for your vehicle.</p></li>
-   <li class="reveal"><span class="n">02</span><h3>Book or drive in</h3><p>Book online or in the app, or just come.</p></li>
-   <li class="reveal"><span class="n">03</span><h3>Relax</h3><p>Enjoy an ice cream while we work.</p></li>
-   <li class="reveal"><span class="n">04</span><h3>Shine</h3><p>Drive away clean and fresh.</p></li>
+   <li><span class="n">1</span><h3>Book or drive in</h3><p>Pick a time online or in the app, or just come.</p></li>
+   <li><span class="n">2</span><h3>We wash</h3><p>Your vehicle goes into a bay. Have an ice cream while you wait.</p></li>
+   <li><span class="n">3</span><h3>We message you</h3><p>You get a WhatsApp or app message when it's ready.</p></li>
+   <li><span class="n">4</span><h3>Pay and go</h3><p>Pay by mobile money, QR code or cash, and drive away clean.</p></li>
   </ol>
  </div>
 </section>
 
-<!-- REVIEWS -->
+<section class="app" id="app">
+ <div class="wrap app-in">
+  <div class="app-copy">
+   <h2>The LAS VEGAS app</h2>
+   <ul class="app-list"><li>Book a wash and pick your time</li><li>Pay by M-Pesa, Mixx by Yas, Airtel Money or HaloPesa</li><li>See every wash of your vehicle, even from before you had the app</li><li>Reward points, wash packages and a message when your vehicle is ready</li></ul>
+   <div class="app-btns"><a class="lvb yellow lg" href="https://lasvegas-carwash.onrender.com/get">Download the app</a><a class="lvb onDark lg" href="https://lasvegas-carwash.onrender.com/app">Open the web app</a></div>
+   <p class="app-note">Older Android phone? <a href="https://lasvegas-carwash.onrender.com/download-old">Get the version for older phones</a>.</p>
+  </div>
+  <div class="app-qr"><div class="qr-card"><img src="site/img/qr-get.svg" alt="QR code to download the LAS VEGAS app" width="200" height="200"><b>Scan to download</b><small>Android and iPhone</small></div></div>
+ </div>
+</section>
+
+<section class="treats" id="icecream">
+ <div class="wrap treats-in">
+  <div class="treats-copy">
+   <h2>Ice cream and cold juices while you wait</h2>
+   <p>Ukwaju, strawberry, ballcone, Azam Feast and more, plus fresh juices and cold drinks at the counter.</p>
+  </div>
+  <ul class="treat-list"><li><b>Ice cream</b><span>cones, cups and sticks from TSh 500</span></li><li><b>Fresh juices</b><span>made for a hot Dodoma afternoon</span></li><li><b>Cold drinks</b><span>water and sodas</span></li></ul>
+ </div>
+</section>
+
+<section class="gallery" id="gallery">
+ <div class="wrap">
+  <div class="hd"><h2>Our work</h2><p>Real vehicles, washed at LAS VEGAS.</p></div>
+  <div class="g-grid" id="gGrid"></div>
+ </div>
+</section>
+
 <section class="reviews" id="reviews">
  <div class="wrap">
-  <div class="head center"><p class="kicker reveal">Reviews</p><h2 class="reveal">What our customers say</h2></div>
+  <div class="hd"><h2>What customers say</h2></div>
   <div class="r-grid" id="rGrid"></div>
  </div>
 </section>
 
-<!-- ABOUT (kept short) -->
 <section class="about" id="about">
  <div class="wrap about-in">
-  <figure class="about-photo reveal"><img src="site/img/lx-studio.jpg" alt="A black Lexus with a deep shine" loading="lazy" width="1094" height="730" id="aboutPhoto"></figure>
+  <figure class="about-photo"><img src="site/img/lx-studio.jpg" alt="A black Lexus with a deep shine" loading="lazy" width="1094" height="730" id="aboutPhoto"></figure>
   <div class="about-copy">
-   <p class="kicker reveal">About us</p>
-   <h2 class="reveal">We treat your vehicle like our own</h2>
-   <p class="reveal">From bodaboda to coaster, our team uses the right products and careful hands on every vehicle. Fair prices, honest advice and a smile every time.</p>
-   <div class="counters reveal" id="counters" hidden></div>
+   <h2>We treat your vehicle like our own</h2>
+   <p>From bodaboda to coaster, our team uses the right products and careful hands on every vehicle. Fair prices, honest advice and a friendly welcome every time.</p>
+   <div class="counters" id="counters" hidden></div>
   </div>
  </div>
+ <div id="whyGrid" hidden></div>
 </section>
 
-<!-- FAQ -->
 <section class="faq" id="faq">
  <div class="wrap faq-in">
-  <div class="head"><p class="kicker reveal">FAQ</p><h2 class="reveal">Questions, answered</h2><p class="reveal">Can't find your answer? <a href="#contact">Send us a message</a> or chat with us on WhatsApp.</p></div>
+  <div class="hd"><h2>Questions, answered</h2><p>Something else? <a href="#contact">Send us a message</a> or chat with us on WhatsApp.</p></div>
   <div class="faq-list">
-   <details class="reveal"><summary>Do I need to book, or can I just come?</summary><p>Both work. Booking online or in the app gives you a set time, so you skip the queue. You can also simply drive in.</p></details>
-   <details class="reveal"><summary>Which vehicles do you wash?</summary><p>Bodaboda, bajaji, cars, vans and coasters. We also clean carpets.</p></details>
-   <details class="reveal"><summary>How can I pay?</summary><p>Cash, M-Pesa, Mixx by Yas, Airtel Money, HaloPesa or a QR code. In the app you can pay straight from your phone.</p></details>
-   <details class="reveal"><summary>How long does a wash take?</summary><p>A body wash takes about 30 minutes. A full wash or detailing takes longer; the time is shown when you book.</p></details>
-   <details class="reveal"><summary>What do I get with the app?</summary><p>Online booking, a message when your vehicle is ready, the history of every wash, reward points and wash packages.</p></details>
-   <details class="reveal"><summary>Where are you?</summary><p>Mathias Street, Miyuji, Dodoma. Tap "Get directions" below to open the map.</p></details>
+   <details><summary>Do I need to book, or can I just come?</summary><p>Both work. Booking online or in the app gives you a set time, so you skip the queue. You can also simply drive in.</p></details>
+   <details><summary>Which vehicles do you wash?</summary><p>Bodaboda, bajaji, cars, vans and coasters. We also clean carpets.</p></details>
+   <details><summary>How can I pay?</summary><p>Cash, M-Pesa, Mixx by Yas, Airtel Money, HaloPesa or a QR code. In the app you can pay straight from your phone.</p></details>
+   <details><summary>How long does a wash take?</summary><p>A body wash takes about 30 minutes. A full wash or detailing takes longer; the time is shown when you book.</p></details>
+   <details><summary>What do I get with the app?</summary><p>Online booking, a message when your vehicle is ready, the history of every wash, reward points and wash packages.</p></details>
+   <details><summary>Where are you?</summary><p>Mathias Street, Miyuji, Dodoma. Use "Get directions" below to open the map.</p></details>
   </div>
  </div>
 </section>
 
-<!-- CTA -->
 <section class="cta" id="cta">
  <div class="cta-bg" aria-hidden="true"><img src="site/img/lc-outdoor.jpg" alt="" id="ctaPhoto" loading="lazy"></div>
  <div class="wrap cta-in">
-  <h2 class="reveal">Ready for a sparkling clean vehicle?</h2>
-  <p class="reveal">Book now, or download the app and get your first package.</p>
-  <div class="hero-cta reveal" style="justify-content:center"><button class="btn white lg" data-book>BOOK A WASH</button><a class="btn outline-w lg" href="https://lasvegas-carwash.onrender.com/get">GET THE APP</a></div>
+  <h2>Your vehicle, clean today.</h2>
+  <div class="cta-btns"><button class="lvb yellow lg" data-book>Book a wash</button><a class="lvb onDark lg" href="https://lasvegas-carwash.onrender.com/get">Get the app</a></div>
  </div>
 </section>
 
-<!-- CONTACT -->
 <section class="contact" id="contact">
  <div class="wrap">
-  <div class="head center"><p class="kicker reveal">Contact</p><h2 class="reveal">Come and see us</h2></div>
+  <div class="hd"><h2>Visit or get in touch</h2></div>
   <div class="c-grid">
    <div class="c-info">
     <div class="c-cards" id="cCards"></div>
-    <div class="map reveal" id="map"></div>
+    <div class="map" id="map"></div>
    </div>
-   <form class="c-form reveal" id="contactForm" novalidate>
+   <form class="c-form" id="contactForm" novalidate>
     <h3>Send us a message</h3>
     <label>Your name<input name="name" autocomplete="name" required maxlength="80"></label>
     <label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="0754 123 456" required maxlength="24"></label>
     <label>Message<textarea name="message" rows="5" required maxlength="1500" placeholder="How can we help?"></textarea></label>
     <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button class="btn blue wide" type="submit">SEND MESSAGE</button>
+    <button class="lvb primary lg wide" type="submit">Send message</button>
     <p class="form-msg" role="status"></p>
    </form>
   </div>
@@ -265,12 +216,12 @@ return f(u,o);};})();</script>
 
 <footer class="foot">
  <div class="wrap foot-in">
-  <div class="f-brand"><a class="brand" href="#home"><img src="site/img/logo.png" alt="LAS VEGAS Car Wash" width="54" height="39"><span><b>LAS VEGAS</b><small>CAR WASH</small></span></a><p>Every vehicle, sparkling clean. Ice cream and cold juices while you wait.</p><div class="socials" id="socials"></div></div>
-  <div><h4>Quick links</h4><a href="#prices">Prices</a><a href="#pricing">Packages</a><a href="#icecream">Ice cream</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><a href="#" data-book>Book a wash</a></div>
+  <div class="f-brand"><a class="brand" href="#home"><img src="site/img/logo.png" alt="LAS VEGAS Car Wash" width="54" height="39"><span><b>LAS VEGAS</b><small>CAR WASH</small></span></a><p>A car wash in Miyuji, Dodoma for bodaboda, bajaji, cars, vans and coasters.</p><div class="socials" id="socials"></div></div>
+  <div><h4>Visit</h4><a href="#prices">Prices</a><a href="#pricing">Packages</a><a href="#icecream">Ice cream</a><a href="#gallery">Our work</a><a href="#faq">Questions</a><a href="#" data-book>Book a wash</a></div>
   <div><h4>Services</h4><div id="fServices"></div></div>
   <div><h4>Contact</h4><div id="fContact"></div><h4 class="mt">Apps</h4><a href="https://lasvegas-carwash.onrender.com/get">Customer app</a><a href="https://lasvegas-carwash.onrender.com/app">Web app</a><a href="https://lasvegas-carwash.onrender.com/driver.apk">For our drivers</a></div>
  </div>
- <div class="wrap copy"><span>© <span id="year"></span> LAS VEGAS Car Wash · owned and operated by CHRISTINA EMMANUEL OLLOMY · Business licence No. BL01695972026-2700009289 · Miyuji, Dodoma, Tanzania. All rights reserved.</span><span class="legal"><a href="https://lasvegas-carwash.onrender.com/privacy">Privacy policy</a> · <a href="https://lasvegas-carwash.onrender.com/terms">Terms</a> · <a href="https://lasvegas-carwash.onrender.com/data-deletion">Delete my data</a></span><a href="#home">Back to top ↑</a></div>
+ <div class="wrap copy"><span>© <span id="year"></span> LAS VEGAS Car Wash · owned and operated by CHRISTINA EMMANUEL OLLOMY · Business licence No. BL01695972026-2700009289 · Miyuji, Dodoma, Tanzania. All rights reserved.</span><span class="legal"><a href="https://lasvegas-carwash.onrender.com/privacy">Privacy policy</a> · <a href="https://lasvegas-carwash.onrender.com/terms">Terms</a> · <a href="https://lasvegas-carwash.onrender.com/data-deletion">Delete my data</a></span><a href="#home">Back to top</a></div>
 </footer>
 
 <!-- WhatsApp floating -->
@@ -297,7 +248,7 @@ return f(u,o);};})();</script>
 <!-- Lightbox -->
 <div class="lb" id="lb" hidden><button class="lb-x" aria-label="Close">✕</button><button class="lb-prev" aria-label="Previous">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="lb-next" aria-label="Next">›</button></div>
 
-<script src="site/site.js?v=9"></script><script src="site/hero3d.js?v=4" defer></script>
-<script src="site/xmas.js?v=4"></script><script src="site/lang.js?v=10"></script>
+<script src="site/site.js?v=12"></script>
+<script src="site/xmas.js?v=5"></script><script src="site/lang.js?v=11"></script>
 </body>
 </html>

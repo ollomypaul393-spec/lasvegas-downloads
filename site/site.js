@@ -34,7 +34,7 @@ const WHY=[['shield','Professional Car Care','A trained team that knows how to c
  ['tag','Affordable Packages','Clear prices and packages for every car and every budget.'],
  ['star','Excellent Service Experience','Easy booking, a friendly welcome and updates when your car is ready.']];
 $('#svcGrid').innerHTML=SERVICES.map(([i,t,d],n)=>`<article class="svc"><span class="num">${String(n+1).padStart(2,'0')}</span><div class="ic">${svg(i)}</div><h3>${t}</h3><p>${d}</p></article>`).join('');
-$('#whyGrid').innerHTML=WHY.map(([i,t,d])=>`<div class="why-item"><div class="ic">${svg(i)}</div><h3>${t}</h3><p>${d}</p></div>`).join('');
+if($('#whyGrid'))$('#whyGrid').innerHTML=WHY.map(([i,t,d])=>`<div class="why-item"><div class="ic">${svg(i)}</div><h3>${t}</h3><p>${d}</p></div>`).join('');
 $('#fServices').innerHTML=SERVICES.slice(0,6).map(s=>`<a href="#services">${s[1]}</a>`).join('');
 $('#year').textContent=new Date().getFullYear();
 
@@ -59,15 +59,16 @@ if(waLink){const f=$('#waFloat');f.href=waLink;f.hidden=false;}
 /* ---------- dynamic content ---------- */
 let DATA={services:[],packages:[],reviews:[],gallery:[],photos:{},socials:{},stats:{}};
 const DEFAULT_GALLERY=[['site/img/lc-outdoor.jpg','Land Cruiser, washed and shining'],['site/img/lx-interior.jpg','Dashboard detailing'],['site/img/lx-studio.jpg','Polish and shine'],['site/img/lc-interior.jpg','Interior cleaning'],['site/img/g-front.jpg','Deep shine on a dark saloon'],['site/img/g-headlight.jpg','Headlights crystal clear'],['site/img/g-grille.jpg','Grille detailing'],['site/img/g-bonnet.jpg','Glass and bonnet finish'],['site/img/g-mirror.jpg','Mirrors and trims polished']];
+const nice=t=>{t=String(t||'');return t===t.toUpperCase()&&/[A-Z]{3}/.test(t)?t.toLowerCase().replace(/(^|\s)\S/g,c=>c.toUpperCase()):t;};
 function renderPlans(){const ps=DATA.packages.length?DATA.packages:[];
- $('#plans').innerHTML=ps.map(p=>`<article class="plan ${p.featured?'feat':''}">${p.featured?'<span class="tag">MOST POPULAR</span>':''}<h3>${esc(p.name)}</h3><p class="desc">${esc(p.desc)}</p>
+ $('#plans').innerHTML=ps.map(p=>`<article class="plan ${p.featured?'feat':''}">${p.featured?'<span class="tag">Most popular</span>':''}<h3>${esc(nice(p.name))}</h3><p class="desc">${esc(p.desc)}</p>
   ${p.price?`<div class="price">${esc(/^\d[\d,. ]*$/.test(p.price)?'TSh '+p.price:p.price)}</div><div class="per">per vehicle</div>`:`<div class="price ask">Price on request</div><div class="per">Ask us for your vehicle</div>`}
-  <ul>${(p.items||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><button class="btn ${p.featured?'blue':''}" data-book data-pkg="${esc(p.name)}">BOOK NOW</button></article>`).join('');}
+  <ul>${(p.items||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><button class="btn ${p.featured?'blue':''}" data-book data-pkg="${esc(p.name)}">Book now</button></article>`).join('');}
 function renderGallery(){const up=DATA.gallery||[],items=up.length?up.map(g=>[g.url,g.caption||'LAS VEGAS CARWASH']):DEFAULT_GALLERY;
  const shape=i=>items.length>=5&&i===0?'big':'';
  $('#gGrid').innerHTML=items.map(([u,c],i)=>`<button class="g-item ${shape(i)}" data-i="${i}" data-cap="${esc(c)}" aria-label="View photo: ${esc(c)}"><img src="${esc(u)}" alt="${esc(c)}" loading="lazy"></button>`).join('');GALLERY=items;}
 let GALLERY=[];
-function renderReviews(){const rs=DATA.reviews||[];
+function renderReviews(){const rs=(DATA.reviews||[]).filter(r=>!r.placeholder);
  $('#rGrid').innerHTML=rs.length?rs.map(r=>`<article class="review">${r.placeholder?'<span class="sample">Sample review · to be replaced</span>':''}<div class="stars" aria-label="${r.stars||5} out of 5 stars">${'★'.repeat(r.stars||5)}${'☆'.repeat(5-(r.stars||5))}</div><p>${esc(r.text)}</p><div class="who"><span class="av">${esc(String(r.name||'?').trim()[0]||'?')}</span><span><b>${esc(r.name)}</b><small>LAS VEGAS customer</small></span></div></article>`).join(''):'';
  $('#reviews').hidden=!rs.length;}
 function renderSocial(){const s=DATA.socials||{},l=[];const url=(v,base)=>/^https?:/i.test(v)?v:base+String(v).replace(/^@/,'');
@@ -105,8 +106,8 @@ function observe(){if(reduce||!('IntersectionObserver' in window)){$$('.reveal,.
 function countUp(){$$('[data-count]').forEach(b=>{const n=+b.dataset.count,t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1600),v=Math.round(n*(1-Math.pow(1-k,3)));b.textContent=v.toLocaleString('en-US');if(k<1)requestAnimationFrame(step);};reduce?b.textContent=n.toLocaleString('en-US'):requestAnimationFrame(step);});}
 observe();
 if(!reduce){const car=$('#heroCar'),cta=$('#ctaPhoto'),ctaSec=$('#cta');let tick=false;
- addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{const y=scrollY;if(y<innerHeight*1.2)car.style.transform=`translateY(${y*.12}px)`;
-  const r=ctaSec.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)cta.style.transform=`translateY(${(r.top-innerHeight/2)*-.08}px)`;tick=false;});},{passive:true});}
+ addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{const y=scrollY;if(car&&y<innerHeight*1.2)car.style.transform=`translateY(${y*.12}px)`;
+  if(!ctaSec||!cta){tick=false;return;}const r=ctaSec.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)cta.style.transform=`translateY(${(r.top-innerHeight/2)*-.08}px)`;tick=false;});},{passive:true});}
 
 /* ---------- lightbox ---------- */
 const lb=$('#lb');let li=0;
