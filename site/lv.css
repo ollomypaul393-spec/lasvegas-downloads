@@ -312,3 +312,16 @@ body.lv-xmas .hx{padding-top:176px!important}
 .lv .nav.on-dark .links a:hover,.lv .nav.on-dark .nav-app:hover{background:rgba(255,255,255,.14)}
 .lv .nav.on-dark .burger{background:rgba(255,255,255,.16)}.lv .nav.on-dark .burger i{background:#fff}
 .lv .nav .links a,.lv .nav .nav-app,.lv .nav .brand b{transition:color .25s}
+/* LASVEGAS_MAKES: moving strip of vehicle makes */
+.lv .makes{padding:34px 0 38px!important;background:#fff;border-bottom:1px solid var(--line);overflow:hidden}
+.lv .makes-t{text-align:center;margin:0 auto 20px;color:var(--slate);font-weight:600;font-size:15px;max-width:none}
+.mq{display:flex;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.mq-track{list-style:none;margin:0;padding:0;display:flex;flex:none;gap:56px;padding-right:56px;animation:mq 45s linear infinite}
+.mq:hover .mq-track{animation-play-state:paused}
+.mq-track li{font:800 clamp(22px,2.4vw,30px)/1 InterDisplay,Inter,sans-serif;letter-spacing:-.03em;color:#9aa7ba;white-space:nowrap;transition:color .2s}
+.mq-track li:hover{color:var(--ink)}
+@keyframes mq{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.mq-track{animation:none}.mq{flex-wrap:wrap;justify-content:center;-webkit-mask-image:none;mask-image:none}.mq-track[aria-hidden]{display:none}.mq-track{flex-wrap:wrap;justify-content:center;gap:14px 32px;padding:0 24px}}
+@media (max-width:620px){.mq-track{gap:36px;padding-right:36px;animation-duration:32s}}
+.lv .makes{padding:30px 0 40px!important;background:transparent;border-top:1px solid var(--line);border-bottom:0}
+.hx-pay{padding-bottom:30px}
