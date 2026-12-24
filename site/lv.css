@@ -354,3 +354,6 @@ body.lv-xmas .hx{padding-top:176px!important}
 .lv .mq-track li.mk.lg{background:#fff;border-color:var(--line);min-width:150px;justify-content:center}
 .lv .mq-track li.mk.lg img{filter:none;opacity:1;max-height:40px}
 @media (max-width:620px){.lv .mq-track li.mk{height:46px;padding:0 15px;font-size:15px;gap:8px}.lv .mq-track li.mk span{font-size:17px}.lv .mq-track{gap:10px;padding-right:10px}.lv .mq-rows{gap:10px}}
+/* plain white boxes for names and uploaded logos alike */
+.lv .mq-track li.mk{background:#fff;border-color:var(--line);color:var(--ink);min-width:150px;justify-content:center;box-shadow:0 1px 2px #0b1a2f0d}
+@media (max-width:620px){.lv .mq-track li.mk{min-width:110px}}
