@@ -80,7 +80,7 @@ function renderSocial(){const s=DATA.socials||{},l=[];const url=(v,base)=>/^http
  $('#socials').innerHTML=l.join('');}
 function renderLogos(){const L=(DATA.logos||[]).filter(x=>x&&x.url),box=$('#makesRows');if(!box||!L.length)return;
  const rows=[[],[],[]];L.forEach((x,i)=>rows[i%3].push(x));for(const r of rows)if(!r.length)r.push(...L);
- const item=x=>`<li class="lg"><img src="${esc(x.url)}" alt="${esc(x.name||'')}" loading="lazy"></li>`;
+ const item=x=>`<li class="mk lg"><img src="${esc(x.url)}" alt="${esc(x.name||'')}" loading="lazy"></li>`;
  box.innerHTML=rows.map((r,n)=>{let f=r.slice();while(f.length<8)f=f.concat(r);const h=f.map(item).join('');return `<div class="mq r${n+1}"><ul class="mq-track">${h}</ul><ul class="mq-track" aria-hidden="true">${h}</ul></div>`;}).join('');box.classList.add('has-logos');}
 function renderPhotos(){const p=DATA.photos||{};if(p.about)$('#aboutPhoto').src=p.about;if(p.cta)$('#ctaPhoto').src=p.cta;}
 function renderCounters(){const st=DATA.stats||{},c=[];if(st.washes>=50)c.push(['washes',st.washes,'Cars cleaned']);if(st.customers>=50)c.push(['customers',st.customers,'Customers served']);

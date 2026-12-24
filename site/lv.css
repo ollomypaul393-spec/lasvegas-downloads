@@ -335,3 +335,22 @@ body.lv-xmas .hx{padding-top:176px!important}
 .lv .mq-track li.lg img{max-height:52px;max-width:150px;width:auto;object-fit:contain;filter:grayscale(1);opacity:.6;transition:filter .2s,opacity .2s}
 .lv .mq-track li.lg:hover img{filter:none;opacity:1}
 @media (max-width:620px){.lv .mq-rows{gap:12px}.lv .mq-track li.lg{height:42px;min-width:90px}.lv .mq-track li.lg img{max-height:38px;max-width:110px}.lv .mq.r1 .mq-track{animation-duration:34s}.lv .mq.r2 .mq-track{animation-duration:40s}.lv .mq.r3 .mq-track{animation-duration:30s}}
+/* LASVEGAS_MAKES_4: every make in its own box, tinted by country */
+.lv .mq-track{gap:14px;padding-right:14px}
+.lv .mq-rows{gap:14px}
+.lv .mq-track li.mk{display:inline-flex;align-items:center;gap:10px;height:58px;padding:0 22px;border-radius:12px;border:1px solid;font:700 18px/1 InterDisplay,Inter,sans-serif;letter-spacing:-.01em;white-space:nowrap;transition:transform .2s}
+.lv .mq-track li.mk span{font-size:20px;line-height:1}
+.lv .mq-track li.mk:hover{transform:translateY(-2px)}
+.lv .mk.jp{background:#fff1f2;border-color:#fecdd3;color:#9f1239}
+.lv .mk.de{background:#fefce8;border-color:#fde68a;color:#854d0e}
+.lv .mk.gb{background:#eff6ff;border-color:#bfdbfe;color:#1e3a8a}
+.lv .mk.us{background:#eef2ff;border-color:#c7d2fe;color:#3730a3}
+.lv .mk.fr{background:#f0f9ff;border-color:#bae6fd;color:#075985}
+.lv .mk.it{background:#f0fdf4;border-color:#bbf7d0;color:#166534}
+.lv .mk.se{background:#ecfeff;border-color:#a5f3fc;color:#155e75}
+.lv .mk.kr{background:#f8fafc;border-color:#cbd5e1;color:#1e293b}
+.lv .mk.cn{background:#fef2f2;border-color:#fecaca;color:#991b1b}
+.lv .mk.in{background:#fff7ed;border-color:#fed7aa;color:#9a3412}
+.lv .mq-track li.mk.lg{background:#fff;border-color:var(--line);min-width:150px;justify-content:center}
+.lv .mq-track li.mk.lg img{filter:none;opacity:1;max-height:40px}
+@media (max-width:620px){.lv .mq-track li.mk{height:46px;padding:0 15px;font-size:15px;gap:8px}.lv .mq-track li.mk span{font-size:17px}.lv .mq-track{gap:10px;padding-right:10px}.lv .mq-rows{gap:10px}}
