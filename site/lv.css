@@ -325,3 +325,13 @@ body.lv-xmas .hx{padding-top:176px!important}
 @media (max-width:620px){.mq-track{gap:36px;padding-right:36px;animation-duration:32s}}
 .lv .makes{padding:30px 0 40px!important;background:transparent;border-top:1px solid var(--line);border-bottom:0}
 .hx-pay{padding-bottom:30px}
+/* LASVEGAS_MAKES_3: three moving rows, the middle one moving the other way */
+.lv .mq-rows{display:grid;gap:18px}
+.lv .mq.r1 .mq-track{animation-duration:50s}
+.lv .mq.r2 .mq-track{animation-duration:58s;animation-direction:reverse}
+.lv .mq.r3 .mq-track{animation-duration:46s}
+.lv .mq-track li{font-size:clamp(20px,2vw,26px)}
+.lv .mq-track li.lg{display:flex;align-items:center;justify-content:center;height:56px;min-width:120px;padding:0 6px}
+.lv .mq-track li.lg img{max-height:52px;max-width:150px;width:auto;object-fit:contain;filter:grayscale(1);opacity:.6;transition:filter .2s,opacity .2s}
+.lv .mq-track li.lg:hover img{filter:none;opacity:1}
+@media (max-width:620px){.lv .mq-rows{gap:12px}.lv .mq-track li.lg{height:42px;min-width:90px}.lv .mq-track li.lg img{max-height:38px;max-width:110px}.lv .mq.r1 .mq-track{animation-duration:34s}.lv .mq.r2 .mq-track{animation-duration:40s}.lv .mq.r3 .mq-track{animation-duration:30s}}
