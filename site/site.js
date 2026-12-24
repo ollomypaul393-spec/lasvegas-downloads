@@ -90,7 +90,11 @@ fetch('/site/data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA={...
 
 /* ---------- nav ---------- */
 const nav=$('.nav'),burger=$('.burger'),menu=$('#mobileMenu');
-const onScroll=()=>{nav.classList.toggle('solid',scrollY>40||!menu.hidden);};addEventListener('scroll',onScroll,{passive:true});onScroll();
+const darkSel='.xtree,.app,.cta,.foot,.lvx-gift-sec,.lvx-cd-sec,[data-dark]';
+const isDark=el=>{const m=getComputedStyle(el).backgroundColor.match(/\d+(\.\d+)?/g);if(!m)return false;const[r,g,b,a]=m.map(Number);if(a===0)return false;return (r*299+g*587+b*114)/1000<110;};
+const onScroll=()=>{nav.classList.toggle('solid',scrollY>40||!menu.hidden);let dark=false;const y=nav.querySelector('.nav-in').getBoundingClientRect();const mid=(y.top+y.bottom)/2;
+ document.querySelectorAll(darkSel).forEach(sec=>{const r=sec.getBoundingClientRect();if(r.top<=mid&&r.bottom>=mid)dark=true;});
+ nav.classList.toggle('on-dark',dark&&menu.hidden);};addEventListener('scroll',onScroll,{passive:true});onScroll();
 burger.addEventListener('click',()=>{const open=menu.hidden;menu.hidden=!open;burger.setAttribute('aria-expanded',String(open));onScroll();});
 menu.addEventListener('click',e=>{if(e.target.closest('a,button')){menu.hidden=true;burger.setAttribute('aria-expanded','false');onScroll();}});
 const secs=['home','about','services','pricing','gallery','reviews','contact'].map(id=>document.getElementById(id));

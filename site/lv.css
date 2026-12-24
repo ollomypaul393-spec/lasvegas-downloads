@@ -299,3 +299,16 @@ body.lv-xmas .hx{padding-top:176px!important}
 /* Christmas strip: sits under the floating bar and scrolls away with the page */
 .lv .lvx-site-ribbon{position:absolute!important;top:92px!important;left:50%!important;right:auto!important;transform:translateX(-50%);width:min(1200px,100% - 48px);border-radius:999px;border-bottom:0!important;box-shadow:0 8px 24px -12px #8a0c1f80;z-index:40}
 @media (max-width:620px){.lv .lvx-site-ribbon{top:82px!important;width:calc(100% - 24px);border-radius:22px}}
+/* LASVEGAS_NAV_GLASS: see-through glass bar */
+.lv .nav-in{background:rgba(255,255,255,.28)!important;backdrop-filter:blur(6px) saturate(1.4)!important;-webkit-backdrop-filter:blur(6px) saturate(1.4)!important;border:1px solid rgba(255,255,255,.55)!important;box-shadow:0 6px 24px -14px rgba(11,26,47,.25)!important;transition:background .3s,backdrop-filter .3s,box-shadow .3s}
+.lv .nav.solid .nav-in{background:rgba(255,255,255,.55)!important;backdrop-filter:blur(18px) saturate(1.8)!important;-webkit-backdrop-filter:blur(18px) saturate(1.8)!important;border-color:rgba(255,255,255,.7)!important;box-shadow:0 14px 40px -16px rgba(11,26,47,.35)!important}
+.lv .links a:hover,.lv .links a.on,.lv .nav-app:hover{background:rgba(255,255,255,.6)}
+.lv .burger{background:rgba(255,255,255,.55)}
+.lv .mobile-menu{background:rgba(255,255,255,.78);backdrop-filter:blur(20px) saturate(1.8);-webkit-backdrop-filter:blur(20px) saturate(1.8);border-color:rgba(255,255,255,.7)}
+/* over dark sections the links stay readable */
+.lv .nav.on-dark .nav-in{background:rgba(11,26,47,.38)!important;border-color:rgba(255,255,255,.18)!important;box-shadow:0 14px 40px -16px rgba(0,0,0,.6)!important}
+.lv .nav.on-dark .links a,.lv .nav.on-dark .nav-app,.lv .nav.on-dark .brand b{color:#fff}
+.lv .nav.on-dark .brand small{color:#c9d6e8}
+.lv .nav.on-dark .links a:hover,.lv .nav.on-dark .nav-app:hover{background:rgba(255,255,255,.14)}
+.lv .nav.on-dark .burger{background:rgba(255,255,255,.16)}.lv .nav.on-dark .burger i{background:#fff}
+.lv .nav .links a,.lv .nav .nav-app,.lv .nav .brand b{transition:color .25s}
