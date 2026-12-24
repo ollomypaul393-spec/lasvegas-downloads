@@ -17,11 +17,12 @@
 <link rel="icon" type="image/png" sizes="32x32" href="site/img/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="site/img/icon-192.png"><link rel="apple-touch-icon" href="site/img/apple-touch-icon.png">
 <link rel="preload" href="site/fonts/interdisplay-800.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="site/img/hero-lc.webp" as="image">
-<link rel="preload" href="site/fonts/anton.woff" as="font" type="font/woff" crossorigin><link rel="preload" href="site/fonts/montserrat.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="site/fonts/montserrat.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="site/site.css?v=5">
 <link rel="stylesheet" href="site/bright.css?v=4">
 <link rel="stylesheet" href="site/hero3d.css?v=5">
 <link rel="stylesheet" href="site/edge.css?v=5">
+<link rel="stylesheet" href="site/clean.css?v=2">
 <script>/* GitHub Pages: send live calls to the LAS VEGAS server */
 window.LV_API='https://lasvegas-carwash.onrender.com';(function(){var f=window.fetch.bind(window);
 window.fetch=function(u,o){if(typeof u==='string'){
@@ -31,7 +32,7 @@ return f(u,o);};})();</script>
 <script src="site/config.js"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoWash", "name": "LAS VEGAS Car Wash", "url": "https://lasvegas-carwash.onrender.com/", "image": "https://lasvegas-carwash.onrender.com/site/img/og-image.jpg?v=2", "logo": "https://lasvegas-carwash.onrender.com/site/img/icon-512.png", "telephone": "+255746900600", "address": {"@type": "PostalAddress", "streetAddress": "Mathias Street, Miyuji", "addressLocality": "Dodoma", "addressRegion": "Dodoma", "addressCountry": "TZ"}, "priceRange": "TSh 1,000 – 40,000", "sameAs": ["https://www.instagram.com/las.vegas_carwash/", "https://www.tiktok.com/@las.vegascarwash"], "legalName": "CHRISTINA EMMANUEL OLLOMY", "alternateName": "LAS VEGAS Carwash"}</script>
 </head>
-<body class="bright edge">
+<body class="bright clean">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav" id="top">
@@ -51,25 +52,20 @@ return f(u,o);};})();</script>
 
 <main id="main">
 <!-- HERO -->
-<section class="hero arm" id="home">
- <div class="arm-ghost" aria-hidden="true"><span>LV</span></div>
- <div class="arm-stage" aria-hidden="true"><div class="arm-tilt"><div class="arm-float"><div class="arm-drive"><img src="site/img/hero-lc.webp" alt="Black Land Cruiser, freshly washed at LAS VEGAS" width="1080" height="578" id="heroCar"><span class="arm-glint"></span></div></div></div></div>
- <div class="wrap arm-in">
-  <div class="arm-title">
-   <h1 class="arm-h1"><i><b>Every vehicle,</b></i><br><i><span>sparkling clean.</span></i></h1>
-   <p class="arm-tag reveal">LAS VEGAS<br>CAR WASH</p>
-  </div>
-  <a class="arm-card reveal" href="#gallery"><img src="site/img/lx-interior.jpg" alt="Clean car dashboard after interior detailing" width="260" height="160" loading="eager"><span>See our work in the gallery</span></a>
-  <div class="arm-side reveal">
-   <p class="arm-label"><b>We wash</b><span>Bodaboda · Bajaji · Car · Van · Coaster</span></p>
-   <p class="arm-note">Friendly team, fair prices and a cold ice cream while you wait.</p>
-  </div>
-  <div class="arm-media reveal">
-   <a class="arm-play" href="https://lasvegas-carwash.onrender.com/get"><i></i><img src="site/img/lc-interior.jpg" alt="Clean car interior" width="300" height="120"></a>
-   <p>Get the LAS VEGAS app: wash packages, reminders and rewards in your pocket.</p>
-   <div class="hero-app"><span class="app-chip plain">✓ Pay by mobile money</span><span class="app-chip plain">✓ Ice cream &amp; juices</span></div>
-  </div>
-  <button class="arm-more reveal" data-book><span>Book a wash</span><i>→</i></button>
+<section class="hero ch" id="home">
+ <div class="ch-bg" aria-hidden="true"><img src="site/img/lc-outdoor.jpg" alt="" id="heroCar" width="1600" height="1067" fetchpriority="high"></div>
+ <div class="wrap ch-in">
+  <p class="ch-kicker reveal">LAS VEGAS CAR WASH · MIYUJI, DODOMA</p>
+  <h1 class="ch-h1">Every vehicle,<br><span>sparkling clean.</span></h1>
+  <p class="ch-sub reveal">Bodaboda, bajaji, cars, vans and coasters. Book a time, skip the queue and pay by phone, with a cold ice cream while you wait.</p>
+  <div class="ch-btns reveal"><button class="cbtn primary" data-book>Book a wash</button><a class="cbtn ghost" href="#prices">See prices</a><a class="ch-link" href="https://lasvegas-carwash.onrender.com/get">Get the app <i>→</i></a></div>
+  <div class="ch-pay reveal"><span class="ch-pay-k">Pay your way</span><div class="ch-pay-strip"><div class="ch-pay-in"><b>M-Pesa</b><b>Mixx by Yas</b><b>Airtel Money</b><b>HaloPesa</b><b>QR code</b><b>Cash</b><b>M-Pesa</b><b>Mixx by Yas</b><b>Airtel Money</b><b>HaloPesa</b><b>QR code</b><b>Cash</b></div></div></div>
+ </div>
+ <div class="wrap ch-stats reveal">
+  <div><b>5</b><span>vehicle types, from bodaboda to coaster</span></div>
+  <div><b>4</b><span>mobile money networks accepted</span></div>
+  <div><b>1 app</b><span>to book, pay and see every wash</span></div>
+  <div><b>🍦</b><span>ice cream &amp; cold juices while you wait</span></div>
  </div>
 </section>
 <!-- MARQUEE -->
@@ -188,12 +184,12 @@ return f(u,o);};})();</script>
 <!-- PROCESS -->
 <section class="process" id="process">
  <div class="wrap">
-  <div class="head center"><p class="kicker reveal">How it works</p><h2 class="reveal">Clean in four easy steps</h2></div>
+  <div class="head center"><p class="kicker reveal">How it works</p><h2 class="reveal">Four steps from dusty to sparkling</h2></div>
   <ol class="steps">
-   <li class="reveal"><span class="n">1</span><h3>Choose</h3><p>Pick a wash or package for your vehicle.</p></li>
-   <li class="reveal"><span class="n">2</span><h3>Book or drive in</h3><p>Book online or in the app, or just come.</p></li>
-   <li class="reveal"><span class="n">3</span><h3>Relax</h3><p>Enjoy an ice cream while we work.</p></li>
-   <li class="reveal"><span class="n">4</span><h3>Shine</h3><p>Drive away clean and fresh.</p></li>
+   <li class="reveal"><span class="n">01</span><h3>Choose</h3><p>Pick a wash or package for your vehicle.</p></li>
+   <li class="reveal"><span class="n">02</span><h3>Book or drive in</h3><p>Book online or in the app, or just come.</p></li>
+   <li class="reveal"><span class="n">03</span><h3>Relax</h3><p>Enjoy an ice cream while we work.</p></li>
+   <li class="reveal"><span class="n">04</span><h3>Shine</h3><p>Drive away clean and fresh.</p></li>
   </ol>
  </div>
 </section>
@@ -215,6 +211,21 @@ return f(u,o);};})();</script>
    <h2 class="reveal">We treat your vehicle like our own</h2>
    <p class="reveal">From bodaboda to coaster, our team uses the right products and careful hands on every vehicle. Fair prices, honest advice and a smile every time.</p>
    <div class="counters reveal" id="counters" hidden></div>
+  </div>
+ </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+ <div class="wrap faq-in">
+  <div class="head"><p class="kicker reveal">FAQ</p><h2 class="reveal">Questions, answered</h2><p class="reveal">Can't find your answer? <a href="#contact">Send us a message</a> or chat with us on WhatsApp.</p></div>
+  <div class="faq-list">
+   <details class="reveal"><summary>Do I need to book, or can I just come?</summary><p>Both work. Booking online or in the app gives you a set time, so you skip the queue. You can also simply drive in.</p></details>
+   <details class="reveal"><summary>Which vehicles do you wash?</summary><p>Bodaboda, bajaji, cars, vans and coasters. We also clean carpets.</p></details>
+   <details class="reveal"><summary>How can I pay?</summary><p>Cash, M-Pesa, Mixx by Yas, Airtel Money, HaloPesa or a QR code. In the app you can pay straight from your phone.</p></details>
+   <details class="reveal"><summary>How long does a wash take?</summary><p>A body wash takes about 30 minutes. A full wash or detailing takes longer; the time is shown when you book.</p></details>
+   <details class="reveal"><summary>What do I get with the app?</summary><p>Online booking, a message when your vehicle is ready, the history of every wash, reward points and wash packages.</p></details>
+   <details class="reveal"><summary>Where are you?</summary><p>Mathias Street, Miyuji, Dodoma. Tap "Get directions" below to open the map.</p></details>
   </div>
  </div>
 </section>
@@ -287,6 +298,6 @@ return f(u,o);};})();</script>
 <div class="lb" id="lb" hidden><button class="lb-x" aria-label="Close">✕</button><button class="lb-prev" aria-label="Previous">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="lb-next" aria-label="Next">›</button></div>
 
 <script src="site/site.js?v=9"></script><script src="site/hero3d.js?v=4" defer></script>
-<script src="site/xmas.js?v=4"></script><script src="site/lang.js?v=9"></script>
+<script src="site/xmas.js?v=4"></script><script src="site/lang.js?v=10"></script>
 </body>
 </html>

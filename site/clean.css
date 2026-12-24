@@ -1,0 +1,132 @@
+/* LASVEGAS_CLEAN_1: clean, bright "payments company" look (layout modelled on azampay.com):
+   photo hero with a short headline, two buttons, a "pay your way" strip and a stats row; white cards,
+   big numbered steps, FAQ, full-width call to action and a tidy footer. Body class: "bright clean". */
+@font-face{font-family:Montserrat;src:url(fonts/montserrat.woff) format('woff');font-weight:100 900;font-display:swap}
+.clean{
+ --navy:#0a1f3c;--ink:#0f172a;--text:#334155;--muted:#64748b;--line:#e5eaf2;--soft:#f5f8fc;--blue:#1270e3;--blue2:#1ba3f0;--accent:#ffd400;
+ --r:20px;--shadow:0 1px 2px #0f172a0d,0 10px 30px #0f172a0f;
+ font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:#fff;
+}
+.clean h1,.clean h2,.clean h3,.clean h4{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);letter-spacing:-.02em}
+.clean h2{font-size:clamp(30px,3.6vw,50px);line-height:1.08;font-weight:800;text-transform:none}
+.clean h3{font-weight:700}
+.clean .kicker{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);background:#1270e312;padding:7px 12px;border-radius:999px}
+.clean section{padding:clamp(64px,8vw,110px) 0}
+.clean .head{max-width:760px;margin-bottom:38px}.clean .head.center{margin-left:auto;margin-right:auto;text-align:center}
+.clean .head p:not(.kicker){color:var(--muted);font-size:17px;line-height:1.6}
+
+/* buttons */
+.clean .btn,.cbtn{border-radius:999px!important;font-family:Montserrat,sans-serif;font-weight:700;letter-spacing:.01em;text-transform:none}
+.cbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;font-size:16px;border:1.5px solid transparent;cursor:pointer;text-decoration:none;transition:transform .15s,box-shadow .2s,background .2s}
+.cbtn.primary{background:var(--blue);color:#fff;box-shadow:0 10px 24px #1270e340}.cbtn.primary:hover{background:#0b5fca;transform:translateY(-1px)}
+.cbtn.ghost{background:#ffffff14;color:#fff;border-color:#ffffff66;backdrop-filter:blur(6px)}.cbtn.ghost:hover{background:#ffffff26}
+.clean .btn.blue{background:var(--blue);border-color:var(--blue)}
+
+/* nav */
+.clean .nav{background:#ffffffeb!important;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);box-shadow:none}
+.clean .nav .links a{color:var(--ink);font-weight:600;text-transform:none;letter-spacing:0;font-size:15px}
+.clean .nav .brand b,.clean .nav .brand small{color:var(--ink)}
+
+/* hero */
+.ch{position:relative;padding:150px 0 0!important;min-height:min(880px,100svh);display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:var(--navy);overflow:hidden;isolation:isolate}
+body.lv-xmas .ch{padding-top:200px!important}
+.ch-bg{position:absolute;inset:0;z-index:-1}.ch-bg img{width:100%;height:100%;object-fit:cover;object-position:62% 55%}
+.ch-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#06142aee 0%,#06142acc 38%,#06142a55 70%,#06142a22 100%),linear-gradient(0deg,#06142aee 0%,#06142a00 45%)}
+.ch-in{position:relative;padding-bottom:36px}
+.ch-kicker{font-size:13px;font-weight:700;letter-spacing:.18em;color:#9fd4ff;margin:0 0 18px}
+.ch-h1{font-family:Montserrat,sans-serif!important;font-size:clamp(44px,6.4vw,92px);line-height:1.0;font-weight:800;letter-spacing:-.035em;color:#fff!important;margin:0;max-width:900px}
+.ch-h1 span{color:#5fc2ff}
+.ch-sub{max-width:600px;font-size:clamp(16px,1.5vw,19px);line-height:1.6;color:#d8e3f2;margin:22px 0 30px}
+.ch-btns{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.ch-link{color:#fff;font-weight:700;text-decoration:none;margin-left:8px}.ch-link i{font-style:normal;display:inline-block;transition:transform .2s}.ch-link:hover i{transform:translateX(4px)}
+.ch-pay{display:flex;align-items:center;gap:18px;margin-top:44px;max-width:760px}
+.ch-pay-k{flex:none;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9fb3cc}
+.ch-pay-strip{overflow:hidden;flex:1;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.ch-pay-in{display:flex;gap:10px;width:max-content;animation:chpay 26s linear infinite}
+.ch-pay-in b{flex:none;padding:9px 16px;border-radius:999px;border:1px solid #ffffff2e;background:#ffffff10;color:#fff;font-size:14px;font-weight:700;white-space:nowrap}
+@keyframes chpay{to{transform:translateX(-50%)}}
+.ch-stats{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#fff;border-radius:22px 22px 0 0;box-shadow:0 -10px 40px #06142a33;padding:28px 10px;margin-top:10px}
+.ch-stats div{padding:4px 26px;border-left:1px solid var(--line)}.ch-stats div:first-child{border-left:0}
+.ch-stats b{display:block;font-size:clamp(28px,3vw,40px);font-weight:800;color:var(--ink);letter-spacing:-.03em;line-height:1.1}
+.ch-stats span{display:block;color:var(--muted);font-size:14px;line-height:1.45;margin-top:4px}
+
+/* marquee band under hero: quiet, light */
+.clean .marq{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.clean .marq span{color:var(--ink);font-family:Montserrat,sans-serif!important;font-weight:800;letter-spacing:-.01em;font-size:clamp(18px,2.2vw,28px);text-transform:none}
+.clean .marq span:after{color:var(--blue2)}
+
+/* light sections and cards */
+.clean .prices,.clean .services,.clean .gallery,.clean .reviews,.clean .contact{background:#fff}
+.clean .pricing,.clean .why,.clean .process,.clean .faq,.clean .treats{background:var(--soft)}
+.clean .svc,.clean .plan,.clean .why-item,.clean .review,.clean .c-form,.clean .c-card,.clean .vcard,.clean .price-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);color:var(--text)}
+.clean .plan.pop,.clean .plan.featured{border:2px solid var(--blue);box-shadow:0 18px 40px #1270e326}
+.clean .plan .price,.clean .vcard .vp{font-family:Montserrat,sans-serif!important;font-weight:800;color:var(--ink);letter-spacing:-.03em}
+.clean .svc h3,.clean .plan h3,.clean .why-item h3{color:var(--ink)}
+.clean p{color:inherit}
+
+/* numbered steps like 01 02 03 */
+.clean .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:none}
+.clean .steps li{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;box-shadow:var(--shadow);text-align:left}
+.clean .steps .n{display:block;font-family:Montserrat,sans-serif!important;font-size:54px;font-weight:800;line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:0;background:linear-gradient(180deg,var(--blue),#5fc2ff);-webkit-background-clip:text;background-clip:text;margin-bottom:16px;width:auto;height:auto;border:0;box-shadow:none}
+.clean .steps h3{font-size:20px;margin:0 0 6px}.clean .steps p{color:var(--muted);margin:0}
+
+/* FAQ */
+.faq-in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px;align-items:start}
+.faq .head{margin:0;position:sticky;top:110px}
+.faq .head h2{margin:14px 0 12px}
+.faq .head a{color:var(--blue);font-weight:700}
+.faq-list{display:grid;gap:12px}
+.faq-list details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 22px;box-shadow:var(--shadow)}
+.faq-list summary{list-style:none;cursor:pointer;padding:20px 34px 20px 0;font-weight:700;color:var(--ink);font-size:17px;position:relative}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--soft);color:var(--blue);display:grid;place-items:center;font-size:20px;font-weight:600;transition:transform .2s}
+.faq-list details[open] summary:after{content:"−"}
+.faq-list details p{margin:0 0 20px;color:var(--muted);line-height:1.65}
+
+/* call to action */
+.clean .cta{position:relative;color:#fff}
+.clean .cta h2{color:#fff;font-size:clamp(32px,4.4vw,60px)}
+.clean .cta .btn.white{background:#fff;color:var(--ink)}
+
+/* contact */
+.clean .c-form input,.clean .c-form textarea,.clean .book input,.clean .book select{border-radius:12px;border:1px solid var(--line);background:#fff;font-family:Montserrat,sans-serif}
+
+/* footer */
+.clean .foot{background:var(--navy);color:#b8c6da}
+.clean .foot h4{color:#fff;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.clean .foot a{color:#d7e2f1}.clean .foot a:hover{color:#fff}
+.clean .foot .brand b,.clean .foot .brand small{color:#fff}
+.clean .foot .copy{border-top:1px solid #ffffff1f;color:#8fa3bd;font-size:13px}
+.clean .foot:before{display:none}
+
+/* Christmas tree section stays dark and festive */
+.clean .xtree h2{color:#fff}
+
+@media (max-width:980px){
+ .ch-stats{grid-template-columns:1fr 1fr;row-gap:18px}.ch-stats div:nth-child(3){border-left:0}
+ .clean .steps{grid-template-columns:1fr 1fr}
+ .faq-in{grid-template-columns:1fr;gap:26px}.faq .head{position:static}
+}
+@media (max-width:600px){
+ .ch{padding-top:120px!important;min-height:auto}body.lv-xmas .ch{padding-top:215px!important}
+ .ch-bg img{object-position:70% 50%}
+ .ch-btns .cbtn{flex:1 1 calc(50% - 6px);padding:0 14px}.ch-link{width:100%;margin:6px 0 0}
+ .ch-pay{flex-direction:column;align-items:flex-start;gap:10px;margin-top:30px}.ch-pay-strip{width:100%}
+ .ch-stats div{padding:4px 14px}.ch-stats span{font-size:13px}
+ .clean .steps{grid-template-columns:1fr}
+ .faq-list summary{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){.ch-pay-in{animation:none}}
+
+/* fixes after the first look */
+.clean .steps .n{font-style:normal!important;-webkit-text-stroke:0!important;color:var(--blue)!important;background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;transform:none!important}
+.clean .steps li:before,.clean .steps li:after{display:none!important}
+.clean.bright .show{background:#fff;color:var(--ink)}
+.clean .show h2{font-family:Montserrat,sans-serif!important;font-weight:800;text-transform:none;letter-spacing:-.02em;color:var(--ink)!important}
+.clean .show-k{color:var(--blue)}.clean .show-count,.clean .show-count b{color:var(--ink)}
+.clean .show-img img{filter:none!important;border-radius:18px}
+.clean .show-card figcaption b{color:var(--ink);font-family:Montserrat,sans-serif!important;font-weight:800;text-transform:none}
+.clean .show-card figcaption span,.clean .show-card figcaption small{color:var(--muted)}
+.clean .lvx-gift-sec h2{color:#fff!important;font-family:Montserrat,sans-serif!important;font-weight:800;text-transform:none;letter-spacing:-.02em}
+.clean .lvx-gift-sec p{color:#ffe9e9}
+.ch-kicker.reveal{opacity:1!important;transform:none!important}
